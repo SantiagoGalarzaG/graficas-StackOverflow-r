@@ -1,0 +1,92 @@
+/* ── Variables ───────────────────────────────────────────────────────────── */
+:root {
+  --bg:      #0d1117;
+  --surface: #161b22;
+  --surf2:   #1c2128;
+  --border:  #30363d;
+  --accent:  #58a6ff;
+  --accent2: #f78166;
+  --accent3: #3fb950;
+  --text:    #e6edf3;
+  --muted:   #8b949e;
+}
+
+/* ── Base ────────────────────────────────────────────────────────────────── */
+body { background: var(--bg); color: var(--text);
+       font-family: system-ui, -apple-system, sans-serif; }
+
+.well, .sidebar-panel {
+  background: var(--surface) !important;
+  border-color: var(--border) !important;
+  border-radius: 8px !important;
+}
+
+/* ── Nav pills ───────────────────────────────────────────────────────────── */
+.nav-pills > li > a {
+  color: var(--muted); background: var(--surf2);
+  border: 1px solid var(--border);
+  border-radius: 6px !important; margin-bottom: 4px;
+}
+.nav-pills > li.active > a,
+.nav-pills > li > a:hover {
+  background: var(--accent) !important;
+  color: #fff !important;
+}
+
+/* ── Radio buttons ───────────────────────────────────────────────────────── */
+.radio label, .checkbox label { color: var(--muted) !important; }
+.shiny-input-radiogroup label { color: var(--text) !important; }
+
+/* ── Typography helpers ──────────────────────────────────────────────────── */
+.dash-meta {
+  font-size: 11px; text-transform: uppercase; letter-spacing: .08em;
+  color: var(--accent); font-weight: 700; margin-bottom: 4px;
+}
+.dash-title {
+  font-size: 22px; font-weight: 700; color: var(--text);
+  line-height: 1.25; margin-bottom: 8px;
+}
+.dash-sub {
+  font-size: 14px; color: var(--muted); max-width: 760px;
+  line-height: 1.7; margin-bottom: 18px;
+}
+.dash-sub em { color: var(--accent2); font-style: normal; font-weight: 600; }
+
+/* ── Context block ───────────────────────────────────────────────────────── */
+.ctx-block {
+  background: var(--surf2); border: 1px solid var(--border);
+  border-radius: 8px; padding: 14px 18px; margin-bottom: 16px;
+  font-size: 13px; color: var(--muted); line-height: 1.75;
+}
+.ctx-block strong { color: var(--text); }
+.ctx-block em     { color: var(--accent2); font-style: normal; font-weight: 600; }
+
+/* ── Insight ─────────────────────────────────────────────────────────────── */
+.insight {
+  margin-top: 10px; padding: 12px 16px;
+  background: var(--surf2); border: 1px solid var(--border);
+  border-left: 3px solid var(--accent); border-radius: 8px;
+  font-size: 13px; color: var(--muted); line-height: 1.65;
+}
+.insight strong { color: var(--text); }
+
+/* ── Source ──────────────────────────────────────────────────────────────── */
+.src { font-size: 11px; color: var(--muted); opacity: .7; margin-top: 6px; }
+
+/* ── Divider ─────────────────────────────────────────────────────────────── */
+hr { border-color: var(--border) !important; }
+
+/* ── Selectize ───────────────────────────────────────────────────────────── */
+.selectize-input, .selectize-dropdown {
+  background: var(--surf2) !important;
+  color: var(--text) !important;
+  border-color: var(--border) !important;
+}
+
+/* ── Sidebar brand ───────────────────────────────────────────────────────── */
+.logo-mark {
+  width: 36px; height: 36px; background: var(--accent2);
+  border-radius: 6px; display: flex; align-items: center;
+  justify-content: center; font-weight: 800; font-size: 13px;
+  color: #fff; margin-bottom: 10px;
+}
